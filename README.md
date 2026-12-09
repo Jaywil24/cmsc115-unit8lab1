@@ -53,16 +53,17 @@ Justin Wilson.
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+-None. All four tests (oneToFive, singleNumber, zeroToTen, negativeRange) passed on the first run.
 
 ## What was the issue in the code?
--
+-No logical issue was found. The loop already starts at start, uses <= end so the end value is included, and starts sum at 0.
 
 ## What change did you make to fix it?
--
+-No code change was needed. I verified the method with the tests and documented the result.
+
 
 ## How did the tests help guide your fix?
--
+-Because every test passed, the tests confirmed the method was already correct and showed I shouldn't change code that works.
 
 ---
 
