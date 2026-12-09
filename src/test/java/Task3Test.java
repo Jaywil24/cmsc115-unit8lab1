@@ -6,4 +6,5 @@ public class Task3Test {
     @Test void singleNumber()   { assertEquals(7, BuggyProgram.sumRange(7, 7)); }
     @Test void zeroToTen()      { assertEquals(55, BuggyProgram.sumRange(0, 10)); }
     @Test void negativeRange()  { assertEquals(0, BuggyProgram.sumRange(-3, 3)); }
+    @Test void reverseOrder()   { assertEquals(15, BuggyProgram.sumRange(5, 1)); }
 }

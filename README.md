@@ -53,18 +53,17 @@ Justin Wilson.
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--None. All four tests (oneToFive, singleNumber, zeroToTen, negativeRange) passed on the first run.
+-The reverse-order test (sumRange(5, 1)) failed. It expected 15 but got 0. My original tests only checked normal ranges and all passed, so I missed this case at first.
 
 ## What was the issue in the code?
--No logical issue was found. The loop already starts at start, uses <= end so the end value is included, and starts sum at 0.
+-When start was greater than end, the loop condition (i <= end) was false from the beginning, so the loop never ran and the method returned 0.
 
 ## What change did you make to fix it?
--No code change was needed. I verified the method with the tests and documented the result.
+-Added a check at the start of the method that swaps start and end if they are in reverse order, so the loop always runs from the smaller number to the larger one.
 
 
 ## How did the tests help guide your fix?
--Because every test passed, the tests confirmed the method was already correct and showed I shouldn't change code that works.
-
+-The failing test showed the exact input and the expected result, which pointed to the missing reverse-order case. It also showed that passing tests aren't enough if the tests don't cover every case.
 ---
 
 # Overall Reflection
