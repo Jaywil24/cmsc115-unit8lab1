@@ -37,16 +37,16 @@ Justin Wilson.
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+-All five: mixedValues, allOdd, allEven, emptyArray, and negativeEvens. Each one crashed with an ArrayIndexOutOfBoundsException.
 
 ## What was the issue in the code?
--
+- The loop condition used <= values.length, so it ran one step past the end of the array. The sum also started at 1 instead of 0, which would have made every result 1 too high.
 
 ## What change did you make to fix it?
--
+-Changed the loop condition from <= to < and started sum at 0.
 
 ## How did the tests help guide your fix?
--
+-The exception pointed to line 21 and showed the index going out of bounds, which led me to the loop condition. The expected values in the tests also showed the sum had to start at 0.
 
 ---
 
