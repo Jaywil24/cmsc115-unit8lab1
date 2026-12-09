@@ -70,26 +70,26 @@ Justin Wilson.
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+-Task 1 (getGrade). The failing tests showed the expected and actual grade side by side, so it was easy to see the labels were swapped and the boundaries were off.
 
 ## Which task was the most difficult? Why?
--
+-Task 2 (sumEvenNumbers). There were two separate bugs, and the crash from the loop condition hid the second bug (sum starting at 1) until the first was fixed.
 
 ## How did Git help you track your progress through the debugging process?
--
+-Each fix got its own commit, so GitHub shows a clear history of what changed and when. I could also go back to the original version if a fix broke something.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+-Small commits keep each change separate, which makes it easier to find which change caused a problem and to undo just that change without losing other work.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+-The tests show exactly which inputs fail and what the result should be, so you fix the actual problem instead of guessing. Re-running them after each fix confirms it worked.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+-I completed the Overall Reflection and reviewed the README to confirm my name, repository URL, and all task sections were filled in.
 
 ## Why is it useful to document your work after completing a programming task?
--
+-It explains what was changed and why, so other developers, or I later, can understand the code and the decisions behind it.
