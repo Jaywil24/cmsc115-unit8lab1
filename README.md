@@ -1,36 +1,36 @@
 # Lab Reflection: Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Justin Wilson.
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+(https://github.com/Jaywil24/cmsc115-unit8lab1).
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+-the starter program, the three JUnit test files and the README
 
 ## What was the purpose of this commit?
--
+-saving the original code as a baseline before making changes
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+-highScoreExceeds, midScoreMeets, eightyIsMeets, eightyNineIsMeets
 
 ## What was the issue in the code?
--
+-"Meets" and "Exceeds" were swapped, and > left out the boundary scores of 90 and 80
 
 ## What change did you make to fix it?
--
+-swapped the two return values and changed > to >=
 
 ## How did the tests help guide your fix?
--
+-the failures showed the expected and actual grade for each score, which pointed to the swapped labels and the boundaries
 
 ---
 
